@@ -1,0 +1,25 @@
+# secrets
+.env
+
+# raw / sensitive data, never committed
+pii_findings*.csv
+sample_datetime_20.csv
+sample_person_20.csv
+sample_datetime_20_run2.csv
+sample_person_20_run2.csv
+check_ambiguous.csv
+check_ambiguous2.csv
+score_dist.log
+run.log
+verify_redacted.log
+precision_annex_local.md
+shopfast-kit/data/
+*.duckdb
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# os
+.DS_Store
